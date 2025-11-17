@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SomarDoisValores.MainPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            <Label
+                Text="Aplicativo para somar dois valores"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Entry
+                x:Name="txtValor1"
+                Placeholder="Informe o primeiro valor" />
+            <Entry
+               x:Name="txtValor2"
+               Placeholder="Informe o primeiro valor" />
+            <Label
+                x:Name="lblResultado"
+                SemanticProperties.HeadingLevel="Level2" />
+            <Button
+                x:Name="btnSomar"
+                Text="Calcular" 
+                SemanticProperties.Hint="Clique aqui para somar"
+                Clicked="btnSomar_Clicked" />
+            <Button
+                x:Name="btnLimpar"
+                Text="Limpar" 
+                SemanticProperties.Hint="Clique aqui para Limpar os campos"
+                Clicked="btnLimpar_Clicked" />
+            <Button
+                x:Name="btnSobre"
+                Text="Sobre" 
+                SemanticProperties.Hint="Clique aqui para saber mais do Aplicativo"
+                Clicked="btnSobre_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
